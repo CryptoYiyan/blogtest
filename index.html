@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>澄页 | 个人博客</title>
+    <meta name="description" content="一个关于写作、技术、生活观察与长期学习的个人博客。">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">C</span>
+        <span>澄页</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#writing">文章</a>
+        <a href="#notes">札记</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="博客介绍">
+        <img src="assets/hero-blog.png" alt="阳光洒在书桌、笔记本、电脑和植物上的安静写作场景">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Personal Journal</p>
+          <h1>把日常、技术和思考写成可回看的线索。</h1>
+          <p class="hero-copy">这里记录我在产品、工程、阅读与生活之间的观察。文字不追热点，更关心一件事如何慢慢变清楚。</p>
+          <div class="hero-actions" aria-label="快捷入口">
+            <a class="button primary" href="#writing">读最新文章</a>
+            <a class="button ghost" href="#about">认识我</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-band" aria-label="博客概览">
+        <div class="metric">
+          <strong>48</strong>
+          <span>篇公开文章</span>
+        </div>
+        <div class="metric">
+          <strong>6</strong>
+          <span>个长期主题</span>
+        </div>
+        <div class="metric">
+          <strong>每周</strong>
+          <span>更新一到两次</span>
+        </div>
+      </section>
+
+      <section class="section split" id="writing">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Writing</p>
+          <h2>近期文章</h2>
+        </div>
+
+        <div class="toolbar" aria-label="文章筛选">
+          <label class="search">
+            <span>搜索</span>
+            <input id="searchInput" type="search" placeholder="输入关键词">
+          </label>
+          <div class="filters" role="tablist" aria-label="主题筛选">
+            <button class="filter active" type="button" data-filter="all">全部</button>
+            <button class="filter" type="button" data-filter="tech">技术</button>
+            <button class="filter" type="button" data-filter="life">生活</button>
+            <button class="filter" type="button" data-filter="reading">阅读</button>
+          </div>
+        </div>
+
+        <div class="post-grid" id="postGrid">
+          <article class="post-card" data-category="tech" data-title="把复杂需求拆成可交付的小块">
+            <div class="post-meta">
+              <span>技术</span>
+              <time datetime="2026-05-10">2026.05.10</time>
+            </div>
+            <h3>把复杂需求拆成可交付的小块</h3>
+            <p>从一次后台重构里复盘：边界、验证点和沟通节奏，比一开始的完美架构更重要。</p>
+            <a href="#post-1">阅读全文</a>
+          </article>
+
+          <article class="post-card featured" data-category="life" data-title="一个低噪音的早晨">
+            <div class="post-meta">
+              <span>生活</span>
+              <time datetime="2026-05-03">2026.05.03</time>
+            </div>
+            <h3>一个低噪音的早晨</h3>
+            <p>关于关掉通知、认真泡一杯茶，以及让大脑重新听见自己的声音。</p>
+            <a href="#post-2">阅读全文</a>
+          </article>
+
+          <article class="post-card" data-category="reading" data-title="读书笔记：慢变量">
+            <div class="post-meta">
+              <span>阅读</span>
+              <time datetime="2026-04-24">2026.04.24</time>
+            </div>
+            <h3>读书笔记：慢变量</h3>
+            <p>真正改变判断力的，常常不是一句漂亮结论，而是反复校准后的底层习惯。</p>
+            <a href="#post-3">阅读全文</a>
+          </article>
+
+          <article class="post-card" data-category="tech" data-title="我如何整理一个项目日志">
+            <div class="post-meta">
+              <span>技术</span>
+              <time datetime="2026-04-18">2026.04.18</time>
+            </div>
+            <h3>我如何整理一个项目日志</h3>
+            <p>写给未来自己的项目记录模板：目标、约束、决策、坑和下一步。</p>
+            <a href="#post-4">阅读全文</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section notes" id="notes">
+        <div class="section-heading">
+          <p class="eyebrow">Field Notes</p>
+          <h2>短札记</h2>
+        </div>
+        <div class="note-list">
+          <p><time datetime="2026-05-12">05.12</time> 好的工具会降低开始的阻力，但不会替你决定方向。</p>
+          <p><time datetime="2026-05-08">05.08</time> 重读旧文章时，能看见自己曾经卡住的位置，也能看见已经松开的部分。</p>
+          <p><time datetime="2026-05-01">05.01</time> 每天写一小段，比每月写一篇宏大的总结更接近真实。</p>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>你好，我是这个博客的作者。</h2>
+        </div>
+        <div class="about-copy">
+          <p>我关注如何把混乱的问题整理成清晰的表达，也喜欢记录那些还没有完全想明白、但值得继续追问的念头。</p>
+          <p>这个博客会放一些工程实践、产品观察、读书笔记和生活切片。文章会慢慢迭代，就像一间一直有人收拾的书房。</p>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div>
+          <p class="eyebrow">Newsletter</p>
+          <h2>收到下一封更新</h2>
+        </div>
+        <form class="subscribe" id="subscribeForm">
+          <label>
+            <span>邮箱</span>
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <button class="button primary" type="submit">订阅</button>
+          <p id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 澄页</span>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
